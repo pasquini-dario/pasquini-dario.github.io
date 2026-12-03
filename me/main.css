@@ -3304,3 +3304,42 @@ ul {
 	stroke-linecap: round;
 	stroke-linejoin: round;
 }
+
+/* "Works I like to talk about": show the latest papers, expand for the rest */
+ul.pubs-top {
+	margin-bottom: 0;
+}
+
+.more-pubs {
+	margin-bottom: 2em;
+}
+
+	.more-pubs > ul {
+		margin-bottom: 0;
+	}
+
+	.more-pubs > summary {
+		display: inline-block;
+		list-style: none;
+		cursor: pointer;
+		color: #49bf9d;
+		margin-left: 2em; /* ul padding 1em + li margin .5em + li padding .5em */
+		user-select: none;
+	}
+
+	.more-pubs > summary::-webkit-details-marker {
+		display: none;
+	}
+
+	.more-pubs > summary:hover {
+		text-decoration: underline;
+	}
+
+	.more-pubs .when-open,
+	.more-pubs[open] .when-closed {
+		display: none;
+	}
+
+	.more-pubs[open] .when-open {
+		display: inline;
+	}
